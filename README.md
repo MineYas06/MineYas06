@@ -1,4 +1,4 @@
-# Hi there 👋, I'm MineYas06
+# Hi there 👋, I'm Yasmine
 
 ### 🌟 About Me
 I'm a passionate student in Applied Database Sciences exploring the world of data science. I love turning raw data into meaningful insights, building projects, and learning new technologies every day.  
