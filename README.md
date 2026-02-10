@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there 👋, I'm MineYas06
 
-<!--
-**MineYas06/MineYas06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌟 About Me
+I'm a passionate student in Applied Database Sciences exploring the world of data science. I love turning raw data into meaningful insights, building projects, and learning new technologies every day.  
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on Python and database projects 
+- 🌱 I’m learning data analysis, SQL, and machine learning  
+- 💡 I enjoy solving problems and creating smart solutions  
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/ton-profil)  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Skills
+- Programming: Python, Java, SQL...
+- Data & Analysis: Pandas, NumPy, Matplotlib, Seaborn, Data Cleaning  
+- Databases: MySQL, PostgreSQL, BigQuery  
+- Other Tools:Git, GitHub, Anaconda Navigator  
+
+### 💻 Projects
+Here are some of my main projects:  
+- Student Management System (Python) – Create students, track progress, simulate semesters, manage graduation  
+- Bitcoin Price Analysis (Python & R) – Hourly analysis, z-scores, boxplots, and strategy insights  
+- Malicious Connection Classification (Machine Learning)– Data preprocessing, feature selection, and classification  
+
+### 📊 GitHub Stats
+![MineYas06 GitHub stats](https://github-readme-stats.vercel.app/api?username=MineYas06&show_icons=true&theme=tokyonight)
+
+### ⚡ Fun Fact
+I’m passionate about data, tech, and problem-solving, and I love turning ideas into projects! 🚀
